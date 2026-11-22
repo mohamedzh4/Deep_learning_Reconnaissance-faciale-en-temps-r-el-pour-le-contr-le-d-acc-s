@@ -1,5 +1,5 @@
 camera:
-  index: 1
+  index: 2
   width: 1000
   height: 1000
 model:
@@ -14,9 +14,9 @@ matching:
 decision:
   window: 20
   min_votes: 19
-  cooldown_s: 60
+  cooldown_s: 15
 door:
-  open_seconds: 30
+  open_seconds: 5
 runtime:
   process_every: 10
 enroll:
@@ -24,7 +24,7 @@ enroll:
 liveness:
   enabled: true
   model: models/liveness/antispoof.onnx
-  threshold: 0.5
+  threshold: 0.4
   size: 128
   crop_scale: 2.0
 paths:
